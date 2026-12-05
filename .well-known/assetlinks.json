@@ -1,12 +1,15 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.van86hub.mongongoway",
       "sha256_cert_fingerprints": [
         "F2:EB:06:AD:26:B9:C2:E1:77:19:DD:01:AE:76:96:6A:E7:4E:8C:6C:E6:EC:98:CC:95:59:32:8F:AF:88:3E:40",
-        "C6:1A:09:9B:48:C9:37:1F:8C:04:4C:BA:9D:3F:AD:34:E9:F3:BC:A8:6D:AC:93:C5:62:D1:80:14:99:CC:C2:93"
+        "C6:1A:09:9B:48:C9:37:1F:8C:04:4C:BA:9D:3F:AD:34:E9:F3:BC:A8:6D:AC:93:C5:62:D1:80:14:99:CC:C2:93",
+        "81:4B:43:19:AA:F5:C4:6C:6B:46:F6:8C:8E:9E:F2:54:1B:02:2C:89:61:55:6B:EB:55:39:56:E7:5D:A4:16:7B"
       ]
     }
   }
